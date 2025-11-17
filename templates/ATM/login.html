@@ -1,0 +1,10 @@
+ {% extends 'ATM/base.html' %}
+{% block content %}
+<h1 align="center">Login</h1>
+<form method="post" align="center">
+  {% csrf_token %}
+  {{ form.as_p }}
+  <button type="submit">Login</button>
+</form>
+{% endblock %}
+
